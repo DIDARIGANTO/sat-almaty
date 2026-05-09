@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ремонт компьютеров и ноутбуков Алматы | S.A.T group — выезд за 60 минут</title>
+<meta name="description" content="Ремонт компьютеров и ноутбуков в Алматы с выездом мастера за 60 минут. Установка Windows, антивирусов и программ. Недорого. Гарантия качества. S.A.T group, Проспект Суюнбая, 172а. +7 747 914 5106.">
+<meta name="keywords" content="ремонт компьютеров Алматы, ремонт ноутбуков Алматы, ремонт компьютера недорого, ремонт ноутбука недорого, срочный ремонт компьютеров Алматы, компьютерный мастер Алматы, установка Windows Алматы, удаление вирусов Алматы, чистка ноутбука Алматы">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="KZ-ALA">
+<meta name="geo.placename" content="Алматы">
+<meta name="geo.position" content="43.238949;76.889709">
+<meta name="ICBM" content="43.238949, 76.889709">
+<meta property="og:title" content="S.A.T group — Ремонт компьютеров и ноутбуков в Алматы">
+<meta property="og:description" content="Выезд мастера за 60 минут. Ремонт компьютеров и ноутбуков недорого в Алматы. Гарантия качества.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="S.A.T group">
+<link rel="canonical" href="https://satgroup.kz/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ComputerRepairService",
+  "name": "S.A.T group",
+  "image": "",
+  "description": "Ремонт компьютеров и ноутбуков в Алматы с выездом мастера за 60 минут. Установка Windows, антивирусов и программ.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Проспект Суюнбая, 172а",
+    "addressLocality": "Алматы",
+    "addressRegion": "Алматы",
+    "addressCountry": "KZ"
+  },
+  "telephone": "+77479145106",
+  "url": "https://satgroup.kz",
+  "areaServed": {"@type": "City", "name": "Алматы"},
+  "openingHours": "Mo-Su 08:00-22:00",
+  "priceRange": "$$",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Услуги по ремонту компьютеров",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт компьютеров Алматы"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ремонт ноутбуков Алматы"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Установка Windows Алматы"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Удаление вирусов Алматы"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Диагностика компьютера Алматы"}}
+    ]
+  }
+}
+</script>
+
+<style>
+:root {
+  --bg: #080c10;
+  --bg2: #0d1117;
+  --bg3: #111820;
+  --surface: #141c24;
+  --surface2: #1a2332;
+  --border: rgba(0,220,130,0.12);
+  --border2: rgba(0,220,130,0.06);
+  --accent: #00dc82;
+  --accent2: #00b8f5;
+  --accent-dim: rgba(0,220,130,0.08);
+  --text: #e8f4f0;
+  --text2: #8fa8b8;
+  --text3: #4d6477;
+  --mono: 'JetBrains Mono', monospace;
+  --display: 'Syne', sans-serif;
+  --code: 'Space Mono', monospace;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--display);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* CUSTOM CURSOR */
+.cursor {
+  width: 8px; height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.1s ease;
+  mix-blend-mode: screen;
+}
+.cursor-ring {
+  width: 32px; height: 32px;
+  border: 1px solid rgba(0,220,130,0.4);
+  border-radius: 50%;
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 9998;
+  transition: transform 0.15s ease, width 0.2s, height 0.2s, opacity 0.2s;
+}
+.cursor-ring.hover { width: 48px; height: 48px; opacity: 0.6; }
+
+@media (pointer: coarse) {
+  .cursor, .cursor-ring { display: none; }
+  body { cursor: auto; }
+}
+
+/* NOISE OVERLAY */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.4;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(8,12,16,0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border2);
+  transition: all 0.3s;
+}
+nav.scrolled {
+  padding: 14px 40px;
+  background: rgba(8,12,16,0.97);
+}
+
+.nav-logo {
+  font-family: var(--code);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+.nav-logo span { color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text2);
+  text-decoration: none;
+  transition: color 0.2s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 0; height: 1px;
+  background: var(--accent);
+  transition: width 0.3s;
+}
+.nav-links a:hover { color: var(--accent); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all 0.25s;
+  cursor: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #000;
+  font-weight: 700;
+  border: 1px solid var(--accent);
+}
+.btn-primary:hover {
+  background: transparent;
+  color: var(--accent);
+  box-shadow: 0 0 24px rgba(0,220,130,0.2);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid rgba(0,220,130,0.35);
+}
+.btn-outline:hover {
+  background: rgba(0,220,130,0.08);
+  border-color: var(--accent);
+}
+
+.btn-wa {
+  background: rgba(37,211,102,0.1);
+  color: #25d366;
+  border: 1px solid rgba(37,211,102,0.25);
+}
+.btn-wa:hover {
+  background: rgba(37,211,102,0.18);
+  border-color: #25d366;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+  background: none;
+  border: none;
+}
+.hamburger span {
+  width: 22px; height: 1.5px;
+  background: var(--text);
+  transition: all 0.3s;
+  display: block;
+}
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(4.5px, 4.5px); }
+.hamburger.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(4.5px, -4.5px); }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 120px 40px 80px;
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,220,130,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,220,130,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+}
+
+.hero-glow {
+  position: absolute;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(0,220,130,0.08) 0%, transparent 70%);
+  top: -100px; right: -100px;
+  pointer-events: none;
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+.hero-glow2 {
+  position: absolute;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(0,184,245,0.05) 0%, transparent 70%);
+  bottom: 0; left: 10%;
+  pointer-events: none;
+  animation: pulse-glow 5s ease-in-out infinite reverse;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.7; }
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 2px;
+  margin-bottom: 28px;
+  background: var(--accent-dim);
+}
+.hero-badge::before {
+  content: '';
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: blink 1.5s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--accent);
+  position: relative;
+}
+
+.hero-sub {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text2);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  max-width: 480px;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.hero-cta .btn {
+  font-size: 12px;
+  padding: 14px 28px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.hero-stat strong {
+  font-family: var(--code);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+}
+.hero-stat span {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+
+/* TERMINAL CARD */
+.terminal {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(0,220,130,0.05);
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+
+.terminal-bar {
+  background: var(--bg3);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border2);
+}
+.terminal-dots { display: flex; gap: 6px; }
+.terminal-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+}
+.terminal-dot:nth-child(1) { background: #ff5f57; }
+.terminal-dot:nth-child(2) { background: #ffbd2e; }
+.terminal-dot:nth-child(3) { background: #28c840; }
+.terminal-title {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text3);
+  letter-spacing: 0.1em;
+  margin-left: 8px;
+}
+
+.terminal-body {
+  padding: 20px 24px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 2;
+}
+.t-line { display: flex; gap: 10px; }
+.t-prompt { color: var(--accent); user-select: none; }
+.t-cmd { color: #aad4ff; }
+.t-out { color: var(--text2); padding-left: 20px; }
+.t-out.ok { color: var(--accent); }
+.t-out.info { color: var(--accent2); }
+.t-cursor {
+  display: inline-block;
+  width: 8px; height: 14px;
+  background: var(--accent);
+  animation: blink 1s step-end infinite;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+/* SECTION COMMONS */
+section { position: relative; }
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-label::before {
+  content: '';
+  width: 24px; height: 1px;
+  background: var(--accent);
+}
+
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--text);
+}
+.section-title em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* TICKER */
+.ticker-wrap {
+  border-top: 1px solid var(--border2);
+  border-bottom: 1px solid var(--border2);
+  background: var(--bg3);
+  overflow: hidden;
+  padding: 14px 0;
+  white-space: nowrap;
+}
+.ticker-inner {
+  display: inline-flex;
+  animation: ticker 30s linear infinite;
+}
+.ticker-inner:hover { animation-play-state: paused; }
+.ticker-item {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text3);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.ticker-item::after {
+  content: '//';
+  color: var(--accent);
+}
+@keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+/* ADVANTAGES */
+.advantages {
+  padding: 100px 0;
+  background: var(--bg2);
+}
+
+.adv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border2);
+  border: 1px solid var(--border2);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 60px;
+}
+
+.adv-card {
+  background: var(--bg2);
+  padding: 36px 32px;
+  position: relative;
+  transition: background 0.3s;
+  overflow: hidden;
+}
+.adv-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  transform: scaleX(0);
+  transition: transform 0.4s;
+}
+.adv-card:hover { background: var(--surface); }
+.adv-card:hover::before { transform: scaleX(1); }
+
+.adv-num {
+  font-family: var(--code);
+  font-size: 11px;
+  color: var(--text3);
+  letter-spacing: 0.1em;
+  margin-bottom: 20px;
+}
+
+.adv-icon {
+  width: 44px; height: 44px;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+.adv-icon svg { width: 100%; height: 100%; }
+
+.adv-title {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+.adv-desc {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+
+/* SERVICES */
+.services {
+  padding: 100px 0;
+  background: var(--bg);
+}
+
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.service-card {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: 6px;
+  padding: 28px 24px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  cursor: none;
+}
+.service-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,220,130,0.04) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.service-card:hover {
+  border-color: rgba(0,220,130,0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,220,130,0.1);
+}
+.service-card:hover::after { opacity: 1; }
+
+.service-code {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 16px;
+}
+
+.service-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.service-name {
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.service-price {
+  font-family: var(--code);
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.service-arrow {
+  position: absolute;
+  top: 24px; right: 20px;
+  width: 20px; height: 20px;
+  color: var(--text3);
+  transition: all 0.3s;
+  opacity: 0;
+}
+.service-card:hover .service-arrow {
+  color: var(--accent);
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+/* BUSINESS */
+.business {
+  padding: 100px 0;
+  background: var(--bg2);
+  overflow: hidden;
+}
+
+.business-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.business-content .section-title { margin-bottom: 24px; }
+
+.business-text {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.business-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+.business-list li {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text2);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.business-list li::before {
+  content: '▸';
+  color: var(--accent);
+  font-size: 10px;
+}
+
+.code-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.code-header {
+  background: var(--bg3);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border2);
+}
+.code-lang {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+.code-copy { color: var(--accent); font-size: 10px; cursor: none; }
+.code-body { padding: 20px 20px; }
+.code-line { display: flex; gap: 12px; margin-bottom: 2px; }
+.ln { color: var(--text3); user-select: none; min-width: 16px; text-align: right; }
+.kw { color: #ff79c6; }
+.fn { color: #50fa7b; }
+.str { color: #f1fa8c; }
+.num { color: #bd93f9; }
+.cm { color: var(--text3); }
+.op { color: var(--accent2); }
+
+/* TRUST */
+.trust {
+  padding: 100px 0;
+  background: var(--bg);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.trust-card {
+  border: 1px solid var(--border2);
+  border-radius: 6px;
+  padding: 32px 28px;
+  background: var(--surface);
+  position: relative;
+  transition: all 0.3s;
+}
+.trust-card:hover {
+  border-color: var(--border);
+  background: var(--surface2);
+}
+
+.trust-num {
+  font-family: var(--code);
+  font-size: 48px;
+  font-weight: 700;
+  color: rgba(0,220,130,0.1);
+  line-height: 1;
+  margin-bottom: 16px;
+  letter-spacing: -0.03em;
+}
+.trust-title {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.trust-desc {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+
+/* CTA BAND */
+.cta-band {
+  padding: 80px 0;
+  background: var(--bg3);
+  border-top: 1px solid var(--border2);
+  border-bottom: 1px solid var(--border2);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 100% at 50% 50%, rgba(0,220,130,0.05) 0%, transparent 70%);
+}
+.cta-band-title {
+  font-family: var(--display);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.cta-band-sub {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text2);
+  margin-bottom: 36px;
+}
+.cta-band .btn { font-size: 13px; padding: 16px 32px; }
+.cta-buttons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* CONTACTS */
+.contacts {
+  padding: 100px 0;
+  background: var(--bg2);
+}
+
+.contacts-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info { display: flex; flex-direction: column; gap: 24px; }
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.contact-item:hover {
+  border-color: rgba(0,220,130,0.3);
+  background: var(--surface2);
+}
+
+.contact-icon {
+  width: 40px; height: 40px;
+  background: var(--accent-dim);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent);
+  font-size: 18px;
+}
+.contact-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 4px;
+}
+.contact-value {
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.map-placeholder {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: 8px;
+  overflow: hidden;
+  height: 320px;
+  position: relative;
+}
+.map-placeholder iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.5);
+  opacity: 0.7;
+}
+
+.map-overlay {
+  position: absolute;
+  bottom: 16px; left: 16px;
+  background: rgba(8,12,16,0.92);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 12px 16px;
+  z-index: 2;
+}
+.map-overlay p {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text2);
+  line-height: 1.5;
+}
+.map-overlay strong {
+  color: var(--accent);
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border2);
+  padding: 48px 0 32px;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 40px;
+}
+
+.footer-brand .nav-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+.footer-desc {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text3);
+  line-height: 1.7;
+  max-width: 280px;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 16px;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.footer-links a {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text2);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--accent); }
+
+.footer-bottom {
+  border-top: 1px solid var(--border2);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-copy {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text3);
+  letter-spacing: 0.08em;
+}
+.footer-seo {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--text3);
+  letter-spacing: 0.06em;
+  max-width: 600px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+/* MATRIX ICONS */
+.mx-icon {
+  width: 52px; height: 52px;
+  margin-bottom: 16px;
+  display: block;
+  position: relative;
+}
+.mx-icon svg { width: 100%; height: 100%; overflow: visible; }
+
+@keyframes mx-scan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+@keyframes mx-pulse {
+  0%,100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+@keyframes mx-glitch {
+  0%,94%,100% { transform: translate(0); opacity:1; }
+  95% { transform: translate(-2px, 1px); opacity:0.7; }
+  97% { transform: translate(2px, -1px); opacity:0.85; }
+}
+@keyframes mx-rain {
+  0% { opacity: 0; transform: translateY(-8px); }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(8px); }
+}
+@keyframes mx-blink {
+  0%,49%{ opacity:1; } 50%,100%{ opacity:0; }
+}
+@keyframes mx-circuit {
+  0% { stroke-dashoffset: 80; opacity:0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity:0.6; }
+}
+.adv-card:hover .mx-anim { animation-play-state: running; }
+
+/* MATRIX SERVICE ICONS */
+.svc-mx-icon {
+  width: 44px; height: 44px;
+  margin-bottom: 12px;
+  display: block;
+}
+.svc-mx-icon svg { width: 100%; height: 100%; overflow: visible; }
+
+/* SCROLL ANIMATIONS */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* MOBILE MENU */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(8,12,16,0.98);
+  z-index: 99;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav a {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.mobile-nav a:hover { color: var(--accent); }
+.mobile-nav-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 240px;
+  margin-top: 16px;
+}
+.mobile-nav-cta .btn {
+  font-size: 13px;
+  padding: 16px 24px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .services-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 900px) {
+  nav { padding: 16px 20px; }
+  nav.scrolled { padding: 12px 20px; }
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+  .hamburger { display: flex; }
+
+  .hero { padding: 100px 20px 60px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .terminal { display: none; }
+
+  .container { padding: 0 20px; }
+
+  .adv-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .business-inner { grid-template-columns: 1fr; gap: 40px; }
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+  .contacts-inner { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+  .footer-seo { text-align: left; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .advantages { padding: 60px 0; }
+  .services { padding: 60px 0; }
+  .business { padding: 60px 0; }
+  .trust { padding: 60px 0; }
+  .contacts { padding: 60px 0; }
+}
+
+@media (max-width: 600px) {
+  .adv-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .trust-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 32px; }
+  .hero-stats { gap: 20px; }
+  .section-title { font-size: 28px; }
+}
+
+@media (max-width: 400px) {
+  .services-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="/" class="nav-logo">S.A.T<span>_</span>group</a>
+  <ul class="nav-links">
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#business">Бизнес</a></li>
+    <li><a href="#trust">О нас</a></li>
+    <li><a href="#contacts">Контакты</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="https://wa.me/77479145106" class="btn btn-wa">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a href="tel:+77479145106" class="btn btn-primary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      Позвонить
+    </a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#services" onclick="closeMobileNav()">Услуги</a>
+  <a href="#business" onclick="closeMobileNav()">Бизнес</a>
+  <a href="#trust" onclick="closeMobileNav()">О нас</a>
+  <a href="#contacts" onclick="closeMobileNav()">Контакты</a>
+  <div class="mobile-nav-cta">
+    <a href="tel:+77479145106" class="btn btn-primary" onclick="closeMobileNav()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      +7 747 914 5106
+    </a>
+    <a href="https://wa.me/77479145106" class="btn btn-wa" onclick="closeMobileNav()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Написать в WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Главная">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">Алматы · Суюнбая 172а · Работаем 08:00–22:00</div>
+      <h1>Ремонт компьютеров и ноутбуков<br>в <em>Алматы</em></h1>
+      <p class="hero-sub">Приедем за <strong style="color:var(--accent)">60 минут</strong>, устраним любую проблему и дадим гарантию качества. Ремонт компьютеров и ноутбуков недорого — честные цены без скрытых доплат.</p>
+      <div class="hero-cta">
+        <a href="tel:+77479145106" class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          Позвонить
+        </a>
+        <a href="https://wa.me/77479145106" class="btn btn-wa">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>60</strong><span>Минут выезд</span></div>
+        <div class="hero-stat"><strong>500+</strong><span>Клиентов</span></div>
+        <div class="hero-stat"><strong>12 мес</strong><span>Гарантия</span></div>
+        <div class="hero-stat"><strong>24/7</strong><span>Поддержка</span></div>
+      </div>
+    </div>
+    <div class="terminal" role="img" aria-label="Диагностика компьютера">
+      <div class="terminal-bar">
+        <div class="terminal-dots">
+          <div class="terminal-dot"></div>
+          <div class="terminal-dot"></div>
+          <div class="terminal-dot"></div>
+        </div>
+        <span class="terminal-title">sat-group — diagnostics.sh</span>
+      </div>
+      <div class="terminal-body">
+        <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">sa-diagnose --quick</span></div>
+        <div class="t-out info">→ Scanning system components...</div>
+        <div class="t-out ok">✓ CPU: overheating detected</div>
+        <div class="t-out ok">✓ RAM: 2 bad sectors found</div>
+        <div class="t-out ok">✓ HDD: S.M.A.R.T. warning</div>
+        <div class="t-out ok">✓ OS: requires reinstall</div>
+        <div class="t-line" style="margin-top:8px"><span class="t-prompt">$</span><span class="t-cmd">dispatch --master --eta 60</span></div>
+        <div class="t-out info">→ Finding nearest master...</div>
+        <div class="t-out ok">✓ Master assigned: ETA <span style="color:var(--accent)">47 min</span></div>
+        <div class="t-line" style="margin-top:8px"><span class="t-prompt">$</span><span class="t-cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-inner">
+    <div class="ticker-item">Ремонт компьютеров Алматы</div>
+    <div class="ticker-item">Ремонт ноутбуков недорого</div>
+    <div class="ticker-item">Установка Windows Алматы</div>
+    <div class="ticker-item">Компьютерный мастер на дом</div>
+    <div class="ticker-item">Удаление вирусов Алматы</div>
+    <div class="ticker-item">Срочный ремонт ПК</div>
+    <div class="ticker-item">Выезд за 60 минут</div>
+    <div class="ticker-item">Чистка ноутбука от пыли</div>
+    <div class="ticker-item">Замена SSD Алматы</div>
+    <div class="ticker-item">Настройка Wi-Fi Алматы</div>
+    <div class="ticker-item">Ремонт компьютеров Алматы</div>
+    <div class="ticker-item">Ремонт ноутбуков недорого</div>
+    <div class="ticker-item">Установка Windows Алматы</div>
+    <div class="ticker-item">Компьютерный мастер на дом</div>
+    <div class="ticker-item">Удаление вирусов Алматы</div>
+    <div class="ticker-item">Срочный ремонт ПК</div>
+    <div class="ticker-item">Выезд за 60 минут</div>
+    <div class="ticker-item">Чистка ноутбука от пыли</div>
+    <div class="ticker-item">Замена SSD Алматы</div>
+    <div class="ticker-item">Настройка Wi-Fi Алматы</div>
+  </div>
+</div>
+
+<!-- ADVANTAGES -->
+<section class="advantages" id="advantages" aria-label="Наши преимущества">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Преимущества</div>
+      <h2 class="section-title">Почему выбирают <em>S.A.T group</em></h2>
+    </div>
+    <div class="adv-grid">
+      <div class="adv-card reveal reveal-delay-1">
+        <div class="adv-num">01</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- outer hex ring -->
+            <polygon points="26,2 46,13 46,39 26,50 6,39 6,13" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.35"/>
+            <!-- inner circuit lines -->
+            <line x1="26" y1="8" x2="26" y2="14" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="26" y1="38" x2="26" y2="44" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="8" y1="20" x2="14" y2="20" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="38" y1="20" x2="44" y2="20" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <!-- clock face -->
+            <circle cx="26" cy="26" r="12" stroke="#00dc82" stroke-width="1" fill="none" opacity="0.6"/>
+            <!-- tick marks -->
+            <line x1="26" y1="15" x2="26" y2="17.5" stroke="#00dc82" stroke-width="1.2" opacity="0.8"/>
+            <line x1="37" y1="26" x2="34.5" y2="26" stroke="#00dc82" stroke-width="1" opacity="0.5"/>
+            <line x1="26" y1="37" x2="26" y2="34.5" stroke="#00dc82" stroke-width="1" opacity="0.5"/>
+            <line x1="15" y1="26" x2="17.5" y2="26" stroke="#00dc82" stroke-width="1" opacity="0.5"/>
+            <!-- hands -->
+            <line x1="26" y1="26" x2="26" y2="18" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+            <line x1="26" y1="26" x2="32" y2="28" stroke="#00dc82" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+            <circle cx="26" cy="26" r="1.5" fill="#00dc82"/>
+            <!-- scan line -->
+            <line class="mx-anim" x1="14" y1="26" x2="38" y2="26" stroke="#00dc82" stroke-width="0.5" opacity="0.3" style="animation: mx-pulse 2s ease-in-out infinite"/>
+            <!-- corner brackets -->
+            <path d="M2,10 L2,2 L10,2" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.4"/>
+            <path d="M42,2 L50,2 L50,10" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.4"/>
+            <path d="M2,42 L2,50 L10,50" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.4"/>
+            <path d="M42,50 L50,50 L50,42" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="adv-title">Выезд мастера за 60 минут</div>
+        <div class="adv-desc">Компьютерный мастер выедет к вам на дом или в офис по Алматы в течение часа после звонка.</div>
+      </div>
+      <div class="adv-card reveal reveal-delay-2">
+        <div class="adv-num">02</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- shield matrix shape -->
+            <path d="M26,3 L46,11 L46,27 C46,38 36,46 26,50 C16,46 6,38 6,27 L6,11 Z" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.3"/>
+            <path d="M26,8 L42,15 L42,27 C42,36 34,43 26,46 C18,43 10,36 10,27 L10,15 Z" stroke="#00dc82" stroke-width="1" fill="rgba(0,220,130,0.04)" opacity="0.7"/>
+            <!-- checkmark -->
+            <polyline points="16,26 22,33 36,19" stroke="#00dc82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+            <!-- data lines inside shield -->
+            <line x1="16" y1="22" x2="36" y2="22" stroke="#00dc82" stroke-width="0.4" stroke-dasharray="2 3" opacity="0.25"/>
+            <line x1="16" y1="29" x2="36" y2="29" stroke="#00dc82" stroke-width="0.4" stroke-dasharray="2 3" opacity="0.25"/>
+            <!-- pulse ring -->
+            <circle cx="26" cy="26" r="18" stroke="#00dc82" stroke-width="0.5" fill="none" opacity="0" style="animation: mx-pulse 2.5s ease-in-out infinite 0.5s"/>
+            <!-- corner dots -->
+            <circle cx="2" cy="2" r="1.5" fill="#00dc82" opacity="0.4"/>
+            <circle cx="50" cy="2" r="1.5" fill="#00dc82" opacity="0.4"/>
+            <circle cx="2" cy="50" r="1.5" fill="#00dc82" opacity="0.4"/>
+            <circle cx="50" cy="50" r="1.5" fill="#00dc82" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="adv-title">Гарантия качества услуг</div>
+        <div class="adv-desc">Предоставляем гарантию на все виды работ. Ремонт компьютеров и ноутбуков выполняем надёжно.</div>
+      </div>
+      <div class="adv-card reveal reveal-delay-3">
+        <div class="adv-num">03</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- monitor outline with circuit corners -->
+            <rect x="5" y="7" width="42" height="28" rx="2" stroke="#00dc82" stroke-width="0.9" fill="none" opacity="0.6"/>
+            <!-- screen content - matrix rain glyphs -->
+            <text x="10" y="19" font-family="monospace" font-size="5" fill="#00dc82" opacity="0.9">01 10 11</text>
+            <text x="10" y="25" font-family="monospace" font-size="5" fill="#00dc82" opacity="0.6">SA_GROUP</text>
+            <text x="10" y="31" font-family="monospace" font-size="5" fill="#00dc82" opacity="0.4">_system.</text>
+            <!-- scan line over screen -->
+            <rect x="5" y="20" width="42" height="2" fill="#00dc82" opacity="0.06" style="animation: mx-scan 3s ease-in-out infinite"/>
+            <!-- stand -->
+            <line x1="26" y1="35" x2="26" y2="43" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+            <line x1="18" y1="43" x2="34" y2="43" stroke="#00dc82" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+            <!-- circuit nodes -->
+            <circle cx="5" cy="7" r="1.5" fill="#00dc82" opacity="0.5"/>
+            <circle cx="47" cy="7" r="1.5" fill="#00dc82" opacity="0.5"/>
+            <circle cx="5" cy="35" r="1.5" fill="#00dc82" opacity="0.5"/>
+            <circle cx="47" cy="35" r="1.5" fill="#00dc82" opacity="0.5"/>
+            <!-- signal bars top right -->
+            <rect x="40" y="10" width="2" height="3" fill="#00dc82" opacity="0.4"/>
+            <rect x="43" y="9" width="2" height="4" fill="#00dc82" opacity="0.6"/>
+            <rect x="46" y="8" width="2" height="5" fill="#00dc82" opacity="0.9"/>
+          </svg>
+        </div>
+        <div class="adv-title">Ремонт ПК и ноутбуков</div>
+        <div class="adv-desc">Ремонт компьютеров и ноутбуков любых брендов — Apple, Samsung, Lenovo, HP, Asus, Acer и другие.</div>
+      </div>
+      <div class="adv-card reveal reveal-delay-1">
+        <div class="adv-num">04</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- outer frame -->
+            <rect x="4" y="4" width="44" height="44" rx="3" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.3"/>
+            <!-- 4 window panes with matrix glyph fills -->
+            <rect x="7" y="7" width="18" height="18" rx="1" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.06)" opacity="0.8"/>
+            <rect x="27" y="7" width="18" height="18" rx="1" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.04)" opacity="0.8"/>
+            <rect x="7" y="27" width="18" height="18" rx="1" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.04)" opacity="0.8"/>
+            <rect x="27" y="27" width="18" height="18" rx="1" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.06)" opacity="0.8"/>
+            <!-- code lines inside panes -->
+            <line x1="10" y1="13" x2="22" y2="13" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="10" y1="16" x2="19" y2="16" stroke="#00dc82" stroke-width="0.8" opacity="0.3"/>
+            <line x1="30" y1="13" x2="42" y2="13" stroke="#00dc82" stroke-width="0.8" opacity="0.3"/>
+            <line x1="30" y1="16" x2="38" y2="16" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="10" y1="33" x2="22" y2="33" stroke="#00dc82" stroke-width="0.8" opacity="0.3"/>
+            <line x1="10" y1="36" x2="20" y2="36" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="30" y1="33" x2="42" y2="33" stroke="#00dc82" stroke-width="0.8" opacity="0.5"/>
+            <line x1="30" y1="36" x2="37" y2="36" stroke="#00dc82" stroke-width="0.8" opacity="0.3"/>
+            <!-- center cross (Windows logo style, matrix) -->
+            <line x1="26" y1="4" x2="26" y2="48" stroke="#00dc82" stroke-width="0.5" opacity="0.15"/>
+            <line x1="4" y1="26" x2="48" y2="26" stroke="#00dc82" stroke-width="0.5" opacity="0.15"/>
+            <!-- loading bar bottom-right pane -->
+            <rect x="30" y="40" width="12" height="2" rx="1" fill="rgba(0,220,130,0.2)" stroke="#00dc82" stroke-width="0.4"/>
+            <rect x="30" y="40" width="7" height="2" rx="1" fill="#00dc82" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="adv-title">Windows и программы</div>
+        <div class="adv-desc">Установка и переустановка Windows, антивирусов и офисного ПО. Настройка с нуля или восстановление системы.</div>
+      </div>
+      <div class="adv-card reveal reveal-delay-2">
+        <div class="adv-num">05</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- network nodes -->
+            <circle cx="26" cy="10" r="5" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.08)"/>
+            <circle cx="10" cy="34" r="5" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.06)"/>
+            <circle cx="42" cy="34" r="5" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.06)"/>
+            <!-- connection lines with circuit-style -->
+            <polyline points="26,15 26,22 10,29" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.6"/>
+            <polyline points="26,15 26,22 42,29" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.6"/>
+            <!-- data packets on lines -->
+            <circle cx="18" cy="23.5" r="1.5" fill="#00dc82" opacity="0.8" style="animation: mx-pulse 1.8s ease-in-out infinite"/>
+            <circle cx="34" cy="23.5" r="1.5" fill="#00dc82" opacity="0.8" style="animation: mx-pulse 1.8s ease-in-out infinite 0.9s"/>
+            <!-- person icons inside nodes (simplified matrix style) -->
+            <circle cx="26" cy="8" r="1.5" fill="#00dc82" opacity="0.7"/>
+            <path d="M23,13 Q26,10 29,13" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.7"/>
+            <circle cx="10" cy="32" r="1.5" fill="#00dc82" opacity="0.7"/>
+            <circle cx="42" cy="32" r="1.5" fill="#00dc82" opacity="0.7"/>
+            <!-- org label tag -->
+            <rect x="18" y="42" width="16" height="7" rx="1" stroke="#00dc82" stroke-width="0.7" fill="rgba(0,220,130,0.06)"/>
+            <line x1="22" y1="44.5" x2="30" y2="44.5" stroke="#00dc82" stroke-width="0.7" opacity="0.5"/>
+            <line x1="22" y1="46.5" x2="28" y2="46.5" stroke="#00dc82" stroke-width="0.7" opacity="0.3"/>
+            <!-- corner brackets -->
+            <path d="M2,8 L2,2 L8,2" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.4"/>
+            <path d="M44,2 L50,2 L50,8" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="adv-title">Корпоративные заказы</div>
+        <div class="adv-desc">Обслуживание компьютеров для организаций в Алматы. Договоры на техническое обслуживание офисов.</div>
+      </div>
+      <div class="adv-card reveal reveal-delay-3">
+        <div class="adv-num">06</div>
+        <div class="mx-icon">
+          <svg viewBox="0 0 52 52" fill="none">
+            <!-- coin/price circuit -->
+            <circle cx="26" cy="26" r="20" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.25"/>
+            <circle cx="26" cy="26" r="16" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)" opacity="0.7"/>
+            <!-- inner dashed ring -->
+            <circle cx="26" cy="26" r="12" stroke="#00dc82" stroke-width="0.5" stroke-dasharray="3 3" fill="none" opacity="0.4"/>
+            <!-- ₸ tenge symbol, matrix-drawn -->
+            <line x1="20" y1="18" x2="32" y2="18" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+            <line x1="20" y1="22" x2="32" y2="22" stroke="#00dc82" stroke-width="1" stroke-linecap="round" opacity="0.6"/>
+            <line x1="26" y1="18" x2="26" y2="35" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+            <!-- "CHEAP" morse/binary decorations -->
+            <text x="5" y="12" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.3">0x₸</text>
+            <text x="38" y="43" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.3">OK!</text>
+            <!-- tick/check top right of coin -->
+            <circle cx="36" cy="16" r="5" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.1)"/>
+            <polyline points="33,16 35,18 39,14" stroke="#00dc82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+            <!-- orbit dots -->
+            <circle cx="26" cy="6" r="1.2" fill="#00dc82" opacity="0.5"/>
+            <circle cx="46" cy="26" r="1.2" fill="#00dc82" opacity="0.5"/>
+            <circle cx="26" cy="46" r="1.2" fill="#00dc82" opacity="0.5"/>
+            <circle cx="6" cy="26" r="1.2" fill="#00dc82" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="adv-title">Недорого и честно</div>
+        <div class="adv-desc">Ремонт компьютера недорого — честная диагностика, прозрачные цены, никаких скрытых платежей.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services" aria-label="Услуги по ремонту компьютеров">
+  <div class="container">
+    <div class="services-header reveal">
+      <div>
+        <div class="section-label">Услуги</div>
+        <h2 class="section-title">Что мы <em>делаем</em></h2>
+      </div>
+      <a href="tel:+77479145106" class="btn btn-outline reveal reveal-delay-2" style="align-self:flex-end">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        Вызвать мастера
+      </a>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-001</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="3" y="5" width="38" height="24" rx="2" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <text x="7" y="15" font-family="monospace" font-size="4.5" fill="#00dc82" opacity="0.8">01 SYS</text>
+          <text x="7" y="21" font-family="monospace" font-size="4.5" fill="#00dc82" opacity="0.5">FIX.exe</text>
+          <rect x="5" y="15" width="34" height="1" fill="#00dc82" opacity="0.08" style="animation:mx-scan 2.5s linear infinite"/>
+          <circle cx="3" cy="5" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="41" cy="5" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="3" cy="29" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="41" cy="29" r="1" fill="#00dc82" opacity="0.6"/>
+          <line x1="22" y1="29" x2="22" y2="37" stroke="#00dc82" stroke-width="0.9" opacity="0.6"/>
+          <line x1="14" y1="37" x2="30" y2="37" stroke="#00dc82" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+          <!-- signal bars -->
+          <rect x="34" y="8" width="2" height="2.5" fill="#00dc82" opacity="0.4"/>
+          <rect x="37" y="7" width="2" height="3.5" fill="#00dc82" opacity="0.7"/>
+          <rect x="40" y="6" width="1.5" height="4.5" fill="#00dc82" opacity="0.9"/>
+        </svg></div>
+        <div class="service-name">Ремонт компьютеров</div>
+        <div class="service-price">от 3 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-002</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <!-- laptop matrix style -->
+          <rect x="6" y="6" width="32" height="22" rx="2" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <text x="10" y="14" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.9">LAPTOP</text>
+          <text x="10" y="19" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.5">_repair</text>
+          <rect x="8" y="14" width="28" height="1" fill="#00dc82" opacity="0.07" style="animation:mx-scan 3s linear infinite 0.5s"/>
+          <!-- keyboard base -->
+          <path d="M2,28 L6,28 L6,30 L38,30 L38,28 L42,28 L42,31 L2,31 Z" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.04)"/>
+          <!-- keyboard keys dots -->
+          <circle cx="12" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <circle cx="16" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <circle cx="20" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <circle cx="24" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <circle cx="28" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <circle cx="32" cy="29.5" r="0.8" fill="#00dc82" opacity="0.4"/>
+          <!-- circuit corners -->
+          <path d="M6,6 L2,6 L2,10" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.4"/>
+          <path d="M38,6 L42,6 L42,10" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.4"/>
+          <!-- power dot -->
+          <circle cx="38" cy="37" r="3" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.1)"/>
+          <circle cx="38" cy="37" r="1" fill="#00dc82" opacity="0.8" style="animation:mx-blink 1.5s step-end infinite"/>
+        </svg></div>
+        <div class="service-name">Ремонт ноутбуков</div>
+        <div class="service-price">от 3 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-003</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <!-- radar/scan circle -->
+          <circle cx="22" cy="20" r="14" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.4"/>
+          <circle cx="22" cy="20" r="9" stroke="#00dc82" stroke-width="0.6" fill="none" opacity="0.3" stroke-dasharray="3 3"/>
+          <circle cx="22" cy="20" r="4" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.1)"/>
+          <!-- crosshair -->
+          <line x1="22" y1="6" x2="22" y2="34" stroke="#00dc82" stroke-width="0.5" opacity="0.25"/>
+          <line x1="8" y1="20" x2="36" y2="20" stroke="#00dc82" stroke-width="0.5" opacity="0.25"/>
+          <!-- scan sweep -->
+          <line x1="22" y1="20" x2="34" y2="13" stroke="#00dc82" stroke-width="1" opacity="0.7" style="transform-origin:22px 20px; animation: mx-glitch 3s ease-in-out infinite"/>
+          <!-- blip -->
+          <circle cx="29" cy="14" r="1.5" fill="#00dc82" opacity="0.9" style="animation:mx-pulse 1.5s ease-in-out infinite"/>
+          <!-- label -->
+          <text x="6" y="40" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.5">SCAN.OK</text>
+        </svg></div>
+        <div class="service-name">Диагностика компьютера</div>
+        <div class="service-price">Бесплатно</div>
+      </div>
+      <div class="service-card reveal reveal-delay-4">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-004</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <!-- EKG / diagnostic waveform -->
+          <rect x="3" y="8" width="38" height="26" rx="2" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.04)"/>
+          <!-- EKG line matrix style -->
+          <polyline points="5,24 10,24 13,14 16,34 19,18 22,24 26,24 28,10 30,24 39,24" stroke="#00dc82" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+          <!-- scan line -->
+          <rect x="3" y="18" width="38" height="1" fill="#00dc82" opacity="0.06" style="animation:mx-scan 2s linear infinite 1s"/>
+          <!-- status dot -->
+          <circle cx="39" cy="12" r="2" fill="#00dc82" opacity="0.8" style="animation:mx-blink 1s step-end infinite"/>
+          <!-- corner brackets -->
+          <path d="M3,8 L3,12" stroke="#00dc82" stroke-width="0.6" opacity="0.5"/>
+          <path d="M7,8 L3,8 L3,12" stroke="#00dc82" stroke-width="0.6" fill="none" opacity="0.5"/>
+          <path d="M41,8 L37,8" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <text x="5" y="38" font-family="monospace" font-size="3.5" fill="#00dc82" opacity="0.5">DIAG_NB.sh</text>
+        </svg></div>
+        <div class="service-name">Диагностика ноутбука</div>
+        <div class="service-price">Бесплатно</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-005</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="4" y="4" width="36" height="36" rx="3" stroke="#00dc82" stroke-width="0.7" fill="none" opacity="0.25"/>
+          <rect x="6" y="6" width="15" height="15" rx="1" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.07)"/>
+          <rect x="23" y="6" width="15" height="15" rx="1" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)"/>
+          <rect x="6" y="23" width="15" height="15" rx="1" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)"/>
+          <rect x="23" y="23" width="15" height="15" rx="1" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.07)"/>
+          <text x="8" y="15" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.6">WIN</text>
+          <text x="25" y="15" font-family="monospace" font-size="4" fill="#00dc82" opacity="0.4">_11</text>
+          <line x1="6" y1="22" x2="38" y2="22" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <line x1="22" y1="6" x2="22" y2="38" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <circle cx="38" cy="38" r="3" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.12)"/>
+          <circle cx="38" cy="38" r="1.2" fill="#00dc82" opacity="0.7" style="animation:mx-blink 1.2s step-end infinite"/>
+        </svg></div>
+        <div class="service-name">Установка Windows</div>
+        <div class="service-price">от 5 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-006</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="16" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)" opacity="0.7"/>
+          <circle cx="22" cy="22" r="10" stroke="#00dc82" stroke-width="0.6" stroke-dasharray="3 2" fill="none" opacity="0.4"/>
+          <path d="M22,8 A14,14 0 0,1 36,22" stroke="#00dc82" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9"/>
+          <polyline points="34,18 36,22 32,23" stroke="#00dc82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+          <path d="M22,36 A14,14 0 0,1 8,22" stroke="#00dc82" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+          <polyline points="10,26 8,22 12,21" stroke="#00dc82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.5"/>
+          <text x="16" y="24" font-family="monospace" font-size="4.5" fill="#00dc82" opacity="0.8">RE</text>
+          <circle cx="22" cy="22" r="2" fill="#00dc82" opacity="0.6" style="animation:mx-pulse 2s ease-in-out infinite"/>
+        </svg></div>
+        <div class="service-name">Переустановка Windows</div>
+        <div class="service-price">от 5 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-007</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <path d="M22,3 L38,9 L38,23 C38,33 30,40 22,43 C14,40 6,33 6,23 L6,9 Z" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)" opacity="0.8"/>
+          <path d="M22,8 L34,13 L34,23 C34,31 27,37 22,39 C17,37 10,31 10,23 L10,13 Z" stroke="#00dc82" stroke-width="0.5" stroke-dasharray="2 2" fill="none" opacity="0.3"/>
+          <polyline points="14,23 19,29 30,18" stroke="#00dc82" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+          <circle cx="22" cy="5" r="1.5" fill="#00dc82" opacity="0.5" style="animation:mx-pulse 2.5s ease-in-out infinite"/>
+          <circle cx="37" cy="10" r="1" fill="#00dc82" opacity="0.4"/>
+          <circle cx="7" cy="10" r="1" fill="#00dc82" opacity="0.4"/>
+          <text x="16" y="40" font-family="monospace" font-size="3" fill="#00dc82" opacity="0.35">SECURE</text>
+        </svg></div>
+        <div class="service-name">Установка антивируса</div>
+        <div class="service-price">от 2 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-4">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-008</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="6" y="14" width="32" height="24" rx="2" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <polyline points="6,20 22,8 38,20" stroke="#00dc82" stroke-width="0.9" fill="none" opacity="0.7"/>
+          <line x1="6" y1="20" x2="6" y2="14" stroke="#00dc82" stroke-width="0.9" opacity="0.4"/>
+          <line x1="38" y1="20" x2="38" y2="14" stroke="#00dc82" stroke-width="0.9" opacity="0.4"/>
+          <line x1="12" y1="24" x2="32" y2="24" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <line x1="12" y1="28" x2="28" y2="28" stroke="#00dc82" stroke-width="0.6" opacity="0.5"/>
+          <line x1="12" y1="32" x2="24" y2="32" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <circle cx="22" cy="8" r="2" fill="rgba(0,220,130,0.15)" stroke="#00dc82" stroke-width="0.8"/>
+          <polyline points="20,8 22,10 24,6" stroke="#00dc82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+          <circle cx="36" cy="36" r="3.5" stroke="#00dc82" stroke-width="0.8" fill="rgba(0,220,130,0.1)"/>
+          <line x1="34.5" y1="36" x2="37.5" y2="36" stroke="#00dc82" stroke-width="1" opacity="0.8"/>
+          <line x1="36" y1="34.5" x2="36" y2="37.5" stroke="#00dc82" stroke-width="1" opacity="0.8"/>
+        </svg></div>
+        <div class="service-name">Установка программ</div>
+        <div class="service-price">от 2 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-009</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="12" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)" opacity="0.7"/>
+          <circle cx="22" cy="22" r="7" stroke="#00dc82" stroke-width="0.6" stroke-dasharray="2 2" fill="none" opacity="0.4"/>
+          <circle cx="22" cy="22" r="3" fill="rgba(0,220,130,0.2)" stroke="#00dc82" stroke-width="0.8"/>
+          <line x1="22" y1="10" x2="22" y2="6" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+          <line x1="30" y1="14" x2="33" y2="11" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+          <line x1="34" y1="22" x2="38" y2="22" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+          <line x1="30" y1="30" x2="33" y2="33" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+          <line x1="22" y1="34" x2="22" y2="38" stroke="#00dc82" stroke-width="1" opacity="0.6"/>
+          <line x1="14" y1="30" x2="11" y2="33" stroke="#00dc82" stroke-width="1" opacity="0.4"/>
+          <line x1="10" y1="22" x2="6" y2="22" stroke="#00dc82" stroke-width="1" opacity="0.4"/>
+          <line x1="14" y1="14" x2="11" y2="11" stroke="#00dc82" stroke-width="1" opacity="0.4"/>
+          <line x1="18" y1="18" x2="26" y2="26" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+          <line x1="26" y1="18" x2="18" y2="26" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+          <text x="28" y="10" font-family="monospace" font-size="3.5" fill="#00dc82" opacity="0.4">DEL</text>
+        </svg></div>
+        <div class="service-name">Удаление вирусов</div>
+        <div class="service-price">от 3 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-010</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="38" r="3" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.1)"/>
+          <circle cx="22" cy="38" r="1.2" fill="#00dc82" opacity="0.8" style="animation:mx-pulse 1.5s ease-in-out infinite"/>
+          <path d="M10,28 Q22,18 34,28" stroke="#00dc82" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8"/>
+          <path d="M5,21 Q22,7 39,21" stroke="#00dc82" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.5"/>
+          <path d="M1,14 Q22,-2 43,14" stroke="#00dc82" stroke-width="0.7" fill="none" stroke-linecap="round" opacity="0.3"/>
+          <line x1="22" y1="28" x2="22" y2="35" stroke="#00dc82" stroke-width="0.9" opacity="0.5"/>
+          <circle cx="22" cy="28" r="1.5" fill="#00dc82" opacity="0.6"/>
+          <text x="28" y="40" font-family="monospace" font-size="3.5" fill="#00dc82" opacity="0.35">WiFi</text>
+        </svg></div>
+        <div class="service-name">Настройка интернета и Wi-Fi</div>
+        <div class="service-price">от 3 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-011</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="6" y="10" width="32" height="20" rx="2" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)"/>
+          <path d="M8,14 L36,14" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M8,18 L36,18" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M8,22 L36,22" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M8,26 L36,26" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M14,10 L14,30" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M22,10 L22,30" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M30,10 L30,30" stroke="#00dc82" stroke-width="0.4" opacity="0.2"/>
+          <path d="M14,30 Q14,36 10,38 M22,30 L22,38 M30,30 Q30,36 34,38" stroke="#00dc82" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>
+          <path d="M6,38 Q12,35 18,38 Q24,41 30,38 Q36,35 38,38" stroke="#00dc82" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+          <circle cx="6" cy="10" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="38" cy="10" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="6" cy="30" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="38" cy="30" r="1" fill="#00dc82" opacity="0.5"/>
+          <text x="30" y="9" font-family="monospace" font-size="3" fill="#00dc82" opacity="0.35">FAN</text>
+        </svg></div>
+        <div class="service-name">Чистка ноутбука от пыли</div>
+        <div class="service-price">от 4 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-4">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-012</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="18" y="3" width="8" height="16" rx="4" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <rect x="20" y="5" width="4" height="8" rx="2" fill="rgba(0,220,130,0.15)"/>
+          <line x1="22" y1="19" x2="22" y2="26" stroke="#00dc82" stroke-width="1.2" opacity="0.7"/>
+          <circle cx="22" cy="30" r="8" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <circle cx="22" cy="30" r="4" stroke="#00dc82" stroke-width="0.5" stroke-dasharray="2 2" fill="none" opacity="0.4"/>
+          <circle cx="22" cy="30" r="2" fill="rgba(0,220,130,0.3)" stroke="#00dc82" stroke-width="0.7" style="animation:mx-pulse 1.8s ease-in-out infinite"/>
+          <line x1="8" y1="30" x2="14" y2="30" stroke="#00dc82" stroke-width="0.7" opacity="0.4"/>
+          <line x1="30" y1="30" x2="36" y2="30" stroke="#00dc82" stroke-width="0.7" opacity="0.4"/>
+          <text x="26" y="10" font-family="monospace" font-size="3" fill="#00dc82" opacity="0.4">°C</text>
+          <text x="5" y="32" font-family="monospace" font-size="3" fill="#00dc82" opacity="0.3">HOT</text>
+        </svg></div>
+        <div class="service-name">Замена термопасты</div>
+        <div class="service-price">от 3 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-013</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <polyline points="22,4 14,22 20,22 12,40 30,20 23,20 32,4" stroke="#00dc82" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+          <circle cx="22" cy="4" r="2" fill="#00dc82" opacity="0.4"/>
+          <circle cx="12" cy="40" r="2" fill="#00dc82" opacity="0.4"/>
+          <line x1="4" y1="22" x2="9" y2="22" stroke="#00dc82" stroke-width="0.8" opacity="0.35"/>
+          <line x1="35" y1="22" x2="40" y2="22" stroke="#00dc82" stroke-width="0.8" opacity="0.35"/>
+          <line x1="8" y1="8" x2="12" y2="12" stroke="#00dc82" stroke-width="0.8" opacity="0.25"/>
+          <line x1="36" y1="8" x2="32" y2="12" stroke="#00dc82" stroke-width="0.8" opacity="0.25"/>
+          <text x="28" y="40" font-family="monospace" font-size="3.5" fill="#00dc82" opacity="0.4">FAST</text>
+        </svg></div>
+        <div class="service-name">Ускорение компьютера</div>
+        <div class="service-price">от 4 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-014</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="5" y="18" width="34" height="22" rx="2" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)"/>
+          <rect x="9" y="22" width="10" height="14" rx="1" stroke="#00dc82" stroke-width="0.7" fill="rgba(0,220,130,0.06)"/>
+          <rect x="21" y="22" width="14" height="6" rx="1" stroke="#00dc82" stroke-width="0.7" fill="rgba(0,220,130,0.06)"/>
+          <rect x="21" y="30" width="14" height="6" rx="1" stroke="#00dc82" stroke-width="0.7" fill="rgba(0,220,130,0.04)"/>
+          <line x1="22" y1="4" x2="22" y2="18" stroke="#00dc82" stroke-width="1" stroke-dasharray="2 2" opacity="0.4"/>
+          <path d="M14,4 L22,4 L30,4" stroke="#00dc82" stroke-width="0.8" fill="none" opacity="0.35"/>
+          <polyline points="16,7 22,4 28,7" stroke="#00dc82" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+          <circle cx="22" cy="4" r="2" fill="#00dc82" opacity="0.7" style="animation:mx-pulse 2s ease-in-out infinite"/>
+          <circle cx="5" cy="18" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="39" cy="18" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="5" cy="40" r="1" fill="#00dc82" opacity="0.5"/>
+          <circle cx="39" cy="40" r="1" fill="#00dc82" opacity="0.5"/>
+        </svg></div>
+        <div class="service-name">Апгрейд компьютера</div>
+        <div class="service-price">от 5 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-015</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="5" y="12" width="34" height="22" rx="3" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.05)"/>
+          <rect x="5" y="12" width="34" height="5" rx="3" stroke="#00dc82" stroke-width="0.6" fill="rgba(0,220,130,0.1)" opacity="0.7"/>
+          <circle cx="36" cy="14.5" r="1.5" fill="#00dc82" opacity="0.6" style="animation:mx-blink 1s step-end infinite"/>
+          <circle cx="31" cy="14.5" r="1.5" stroke="#00dc82" stroke-width="0.6" fill="none" opacity="0.5"/>
+          <line x1="10" y1="22" x2="34" y2="22" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <line x1="10" y1="26" x2="28" y2="26" stroke="#00dc82" stroke-width="0.6" opacity="0.5"/>
+          <line x1="10" y1="30" x2="22" y2="30" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <rect x="28" y="32" width="8" height="2" rx="1" fill="rgba(0,220,130,0.2)" stroke="#00dc82" stroke-width="0.4"/>
+          <rect x="28" y="32" width="5" height="2" rx="1" fill="#00dc82" opacity="0.6"/>
+          <text x="7" y="40" font-family="monospace" font-size="3.5" fill="#00dc82" opacity="0.4">SSD_NVMe</text>
+        </svg></div>
+        <div class="service-name">Замена SSD / HDD</div>
+        <div class="service-price">от 5 000 ₸</div>
+      </div>
+      <div class="service-card reveal reveal-delay-4">
+        <svg class="service-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="service-code">SRV-016</div>
+        <div class="svc-mx-icon"><svg viewBox="0 0 44 44" fill="none">
+          <rect x="10" y="16" width="24" height="22" rx="1" stroke="#00dc82" stroke-width="0.9" fill="rgba(0,220,130,0.04)"/>
+          <line x1="10" y1="22" x2="34" y2="22" stroke="#00dc82" stroke-width="0.6" opacity="0.3"/>
+          <line x1="18" y1="22" x2="18" y2="38" stroke="#00dc82" stroke-width="0.5" opacity="0.2"/>
+          <line x1="26" y1="22" x2="26" y2="38" stroke="#00dc82" stroke-width="0.5" opacity="0.2"/>
+          <path d="M16,16 L16,10 Q16,6 22,6 Q28,6 28,10 L28,16" stroke="#00dc82" stroke-width="0.9" fill="none" opacity="0.7"/>
+          <rect x="18" y="28" width="8" height="10" rx="1" stroke="#00dc82" stroke-width="0.7" fill="rgba(0,220,130,0.08)"/>
+          <circle cx="22" cy="33" r="1.2" fill="#00dc82" opacity="0.6"/>
+          <circle cx="10" cy="16" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="34" cy="16" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="10" cy="38" r="1" fill="#00dc82" opacity="0.6"/>
+          <circle cx="34" cy="38" r="1" fill="#00dc82" opacity="0.6"/>
+          <line x1="5" y1="38" x2="10" y2="38" stroke="#00dc82" stroke-width="0.7" opacity="0.4"/>
+          <line x1="34" y1="38" x2="39" y2="38" stroke="#00dc82" stroke-width="0.7" opacity="0.4"/>
+          <text x="12" y="13" font-family="monospace" font-size="3" fill="#00dc82" opacity="0.4">CORP</text>
+        </svg></div>
+        <div class="service-name">Обслуживание для организаций</div>
+        <div class="service-price">Договорная</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS -->
+<section class="business" id="business" aria-label="Корпоративное обслуживание компьютеров в Алматы">
+  <div class="container">
+    <div class="business-inner">
+      <div class="business-content reveal">
+        <div class="section-label">Для бизнеса</div>
+        <h2 class="section-title">Корпоративное<br>обслуживание<br><em>компьютеров</em></h2>
+        <p class="business-text">
+          S.A.T group помогает компаниям поддерживать компьютеры, ноутбуки и офисную технику в рабочем состоянии. Обслуживание компьютеров для организаций в Алматы — настройка рабочих мест, установка программ, антивирусная защита, диагностика и срочный ремонт.
+        </p>
+        <ul class="business-list">
+          <li>Настройка и обслуживание рабочих мест</li>
+          <li>Ремонт компьютеров для организаций Алматы</li>
+          <li>Установка корпоративного ПО и антивирусов</li>
+          <li>Настройка сети и Wi-Fi в офисе</li>
+          <li>Регулярное техническое обслуживание</li>
+          <li>Срочный выезд мастера к вам</li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="tel:+77479145106" class="btn btn-primary">Обсудить контракт</a>
+          <a href="https://wa.me/77479145106" class="btn btn-wa">Написать в WhatsApp</a>
+        </div>
+      </div>
+      <div class="code-block reveal reveal-delay-2">
+        <div class="code-header">
+          <span class="code-lang">contract.ts — S.A.T group</span>
+          <span class="code-copy">TypeScript</span>
+        </div>
+        <div class="code-body">
+          <div class="code-line"><span class="ln">1</span><span class="cm">// Корпоративное обслуживание</span></div>
+          <div class="code-line"><span class="ln">2</span><span class="kw">interface</span> <span class="fn">ServiceContract</span> <span class="op">{</span></div>
+          <div class="code-line"><span class="ln">3</span>&nbsp;&nbsp;<span class="fn">client</span>: <span class="num">string</span>;</div>
+          <div class="code-line"><span class="ln">4</span>&nbsp;&nbsp;<span class="fn">devices</span>: <span class="num">number</span>;</div>
+          <div class="code-line"><span class="ln">5</span>&nbsp;&nbsp;<span class="fn">responseTime</span>: <span class="str">"60min"</span>;</div>
+          <div class="code-line"><span class="ln">6</span>&nbsp;&nbsp;<span class="fn">support</span>: <span class="str">"24/7"</span>;</div>
+          <div class="code-line"><span class="ln">7</span>&nbsp;&nbsp;<span class="fn">guarantee</span>: <span class="str">"12 months"</span>;</div>
+          <div class="code-line"><span class="ln">8</span><span class="op">}</span></div>
+          <div class="code-line"><span class="ln">9</span></div>
+          <div class="code-line"><span class="ln">10</span><span class="kw">const</span> <span class="fn">satGroup</span> = <span class="kw">new</span> <span class="fn">ServiceProvider</span>(<span class="op">{</span></div>
+          <div class="code-line"><span class="ln">11</span>&nbsp;&nbsp;<span class="fn">city</span>: <span class="str">"Алматы"</span>,</div>
+          <div class="code-line"><span class="ln">12</span>&nbsp;&nbsp;<span class="fn">address</span>: <span class="str">"Суюнбая 172а"</span>,</div>
+          <div class="code-line"><span class="ln">13</span>&nbsp;&nbsp;<span class="fn">phone</span>: <span class="str">"+7 747 914 5106"</span>,</div>
+          <div class="code-line"><span class="ln">14</span>&nbsp;&nbsp;<span class="fn">eta</span>: <span class="num">60</span>,</div>
+          <div class="code-line"><span class="ln">15</span><span class="op">});</span></div>
+          <div class="code-line"><span class="ln">16</span></div>
+          <div class="code-line"><span class="ln">17</span><span class="fn">satGroup</span>.<span class="fn">dispatch</span>(<span class="op">{</span></div>
+          <div class="code-line"><span class="ln">18</span>&nbsp;&nbsp;<span class="fn">priority</span>: <span class="str">"URGENT"</span>,</div>
+          <div class="code-line"><span class="ln">19</span>&nbsp;&nbsp;<span class="fn">status</span>: <span class="str">"EN_ROUTE"</span></div>
+          <div class="code-line"><span class="ln">20</span><span class="op">});</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="container" style="position:relative;z-index:2">
+    <div class="section-label" style="justify-content:center">Срочный вызов</div>
+    <h2 class="cta-band-title">Нужен мастер прямо сейчас?</h2>
+    <p class="cta-band-sub">Позвоните или напишите — приедем за 60 минут, ремонт компьютеров и ноутбуков недорого</p>
+    <div class="cta-buttons">
+      <a href="tel:+77479145106" class="btn btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        +7 747 914 5106
+      </a>
+      <a href="https://wa.me/77479145106" class="btn btn-wa">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST -->
+<section class="trust" id="trust" aria-label="О компании S.A.T group">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Доверие</div>
+      <h2 class="section-title">Как мы <em>работаем</em></h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-card reveal reveal-delay-1">
+        <div class="trust-num">01</div>
+        <div class="trust-title">Быстрый выезд мастера</div>
+        <div class="trust-desc">Компьютерный мастер по Алматы выезжает к вам домой или в офис в течение 60 минут. Работаем без выходных.</div>
+      </div>
+      <div class="trust-card reveal reveal-delay-2">
+        <div class="trust-num">02</div>
+        <div class="trust-title">Аккуратная работа</div>
+        <div class="trust-desc">Работаем с уважением к вашей технике и дому. Убираем за собой, не оставляем следов.</div>
+      </div>
+      <div class="trust-card reveal reveal-delay-3">
+        <div class="trust-num">03</div>
+        <div class="trust-title">Объясняем понятно</div>
+        <div class="trust-desc">Рассказываем о проблеме простыми словами, без технического жаргона. Вы всегда знаете, что происходит.</div>
+      </div>
+      <div class="trust-card reveal reveal-delay-1">
+        <div class="trust-num">04</div>
+        <div class="trust-title">Гарантия на работы</div>
+        <div class="trust-desc">Предоставляем официальную гарантию на все выполненные работы. Ремонт ноутбука недорого — с гарантией качества.</div>
+      </div>
+      <div class="trust-card reveal reveal-delay-2">
+        <div class="trust-num">05</div>
+        <div class="trust-title">Работаем по всей Алматы</div>
+        <div class="trust-desc">Сервисный центр S.A.T group обслуживает все районы Алматы. Ремонт ноутбуков рядом с вами.</div>
+      </div>
+      <div class="trust-card reveal reveal-delay-3">
+        <div class="trust-num">06</div>
+        <div class="trust-title">На дом и в офис</div>
+        <div class="trust-desc">Можно вызвать мастера домой или в офис. Ремонт компьютеров на дому в Алматы — удобно и быстро.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts" id="contacts" aria-label="Контакты S.A.T group Алматы">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Контакты</div>
+      <h2 class="section-title"><em>S.A.T group</em> — Алматы</h2>
+    </div>
+    <div class="contacts-inner" style="margin-top:48px;grid-template-columns:1fr;max-width:600px">
+      <div class="contact-info reveal reveal-delay-1">
+        <h3 style="font-family:var(--mono);font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--text3);margin-bottom:8px">Связаться с нами</h3>
+        <a href="tel:+77479145106" class="contact-item">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91A16 16 0 0016.09 17.9l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Телефон</div>
+            <div class="contact-value">+7 747 914 5106</div>
+          </div>
+        </a>
+        <a href="https://wa.me/77479145106" class="contact-item" target="_blank" rel="noopener noreferrer">
+          <div class="contact-icon" style="color:#25d366;background:rgba(37,211,102,0.1)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-value">+7 747 914 5106</div>
+          </div>
+        </a>
+        <div class="contact-item" style="text-decoration:none">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Адрес</div>
+            <div class="contact-value">Алматы, Проспект Суюнбая, 172а</div>
+          </div>
+        </div>
+        <div class="contact-item" style="text-decoration:none">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Режим работы</div>
+            <div class="contact-value">Ежедневно 08:00 — 22:00</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a href="tel:+77479145106" class="btn btn-primary" style="flex:1;justify-content:center">Позвонить</a>
+          <a href="https://wa.me/77479145106" class="btn btn-wa" style="flex:1;justify-content:center" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="nav-logo">S.A.T<span>_</span>group</a>
+        <p class="footer-desc">Ремонт компьютеров и ноутбуков в Алматы с выездом мастера за 60 минут. Компьютерный мастер на дом и в офис. Алматы, Проспект Суюнбая, 172а.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="tel:+77479145106" class="btn btn-primary" style="font-size:10px;padding:8px 16px">Позвонить</a>
+          <a href="https://wa.me/77479145106" class="btn btn-wa" style="font-size:10px;padding:8px 16px" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Услуги</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Ремонт компьютеров Алматы</a></li>
+          <li><a href="#services">Ремонт ноутбуков Алматы</a></li>
+          <li><a href="#services">Установка Windows Алматы</a></li>
+          <li><a href="#services">Удаление вирусов Алматы</a></li>
+          <li><a href="#services">Чистка ноутбука от пыли</a></li>
+          <li><a href="#services">Замена SSD Алматы</a></li>
+          <li><a href="#services">Настройка Wi-Fi Алматы</a></li>
+          <li><a href="#services">Диагностика компьютера</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+77479145106">+7 747 914 5106</a></li>
+          <li><a href="https://wa.me/77479145106" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a href="#contacts">Алматы, Суюнбая 172а</a></li>
+          <li><a href="#business">Для бизнеса</a></li>
+        </ul>
+        <h4 style="margin-top:24px">Районы Алматы</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+77479145106">Бостандыкский</a></li>
+          <li><a href="tel:+77479145106">Алмалинский</a></li>
+          <li><a href="tel:+77479145106">Ауэзовский</a></li>
+          <li><a href="tel:+77479145106">Турксибский</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 S.A.T group — Ремонт компьютеров и ноутбуков в Алматы</span>
+      <span class="footer-seo">Ремонт компьютеров Алматы · Ремонт ноутбуков недорого · Компьютерный мастер на дом Алматы · Установка Windows Алматы · Удаление вирусов · Сервисный центр ноутбуков Алматы · Проспект Суюнбая 172а</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// CUSTOM CURSOR
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursor-ring');
+let mx = 0, my = 0, rx = 0, ry = 0;
+
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.transform = `translate(${mx - 4}px, ${my - 4}px)`;
+});
+
+function animRing() {
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.transform = `translate(${rx - 16}px, ${ry - 16}px)`;
+  requestAnimationFrame(animRing);
+}
+animRing();
+
+document.querySelectorAll('a, button, .service-card, .adv-card').forEach(el => {
+  el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+  el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+});
+
+// NAV SCROLL
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// HAMBURGER
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobile-nav');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileNav.classList.toggle('open');
+  document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+});
+function closeMobileNav() {
+  hamburger.classList.remove('active');
+  mobileNav.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// SCROLL REVEAL
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => observer.observe(el));
+
+// SMOOTH ANCHOR SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
